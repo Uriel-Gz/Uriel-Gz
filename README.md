@@ -1,5 +1,5 @@
 ## 💫 About Me:
-Hello, I´m Uriel and I´m a developer<br><br>Actualy i am studing Lic. in Commputing Ciencies 🤓, and i am on my way to tomorrow 🦾.
+Hello, I´m Uriel and I´m a developer<br><br>Actualy i am a Lic. in Commputing Ciencies and i am searching for a new life challenge.
 
 
 ### 🌐 Socials:
