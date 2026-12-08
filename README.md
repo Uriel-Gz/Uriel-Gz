@@ -11,19 +11,3 @@ Hello, I´m Uriel and I´m a developer<br><br>Actualy i am studing Lic. in Commp
 ### 📊 GitHub Stats:
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Uriel-Gz&theme=react&hide_border=true">
-
-</p>
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Uriel-Gz&theme=react&hide_border=true&include_all_commits=false&count_private=true">
-</p>
-<p align="center">
-<img height="175px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uriel-Gz&theme=react&hide_border=true&include_all_commits=false&count_private=true&layout=compact">
-</p>
-
-### 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Uriel-Gz&theme=juicyfresh&no-frame=true&no-bg=false&margin-w=4)
-
----
-[![](https://visitcount.itsvg.in/api?id=Uriel-Gz&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
